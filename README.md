@@ -7,7 +7,7 @@ I am currently looking for a LIA (Lärande i Arbete) that starts in September 20
 
 📫 Contact me on [LinkedIn](https://www.linkedin.com/in/fredrik-levai-jansson-954197301) or [Email](mailto:freddelj@gmail.com)
 
-Visit my portfolio [here](http://fredriklevai.se/).
+🌐 Visit my portfolio [here](http://fredriklevai.se/).
 
 <!--
 **FredrikLevaiJ/FredrikLevaiJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
