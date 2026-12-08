@@ -4,7 +4,7 @@ I'm a **.NET developer student** at TUC Yrkeshögskola, currently looking for a 
 
 * 🎓 Previously studied .NET at Lexicon Linköping — liked it so much that I wanted to broaden my knowledge and finally start working with system development.
 * 🌐 Check out my work on my [Portfolio](http://fredriklevai.se/)
-* 📫 Contact me on [LinkedIn]([DIN-LÄNK](https://www.linkedin.com/in/fredrik-levai-jansson-954197301) or via [Email](mailto:freddelj@gmail.com)
+* 📫 Contact me on [LinkedIn](https://www.linkedin.com/in/fredrik-levai-jansson-954197301) or via [Email](mailto:freddelj@gmail.com)
 
 <!--
 ## Hi there 👋
