@@ -6,6 +6,7 @@ I have previously studied programming at Lexicon Linköping, studying .NET aswel
 I am currently looking for a LIA (Lärande i Arbete) that starts in September 2027.
 
 📫 Contact me on [LinkedIn](https://www.linkedin.com/in/fredrik-levai-jansson-954197301) or [Email](mailto:freddelj@gmail.com)
+
 Visit my portfolio [here](http://fredriklevai.se/).
 
 <!--
